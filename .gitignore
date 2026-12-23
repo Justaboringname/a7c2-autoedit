@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.app/
+.DS_Store
+# 个人照片和需求原文, 只留在本机
+references/
