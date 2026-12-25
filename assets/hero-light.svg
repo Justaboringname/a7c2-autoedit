@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t">
+<title id="t">a7c2-autoedit：插上索尼 A7C II 的存储卡，自动归档原片并做 SHA-256 校验，弹出卡，修图加滤镜，再以可复原的 RAW 放进 macOS 照片。</title>
+<style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.tx { fill: #1f1e1c; }
+.mu { fill: #6f6d66; }
+.clay { fill: #b3532f; }
+.sage { fill: #5f7347; }
+.eyebrow { font-size: 22px; letter-spacing: 4px; }
+.title { font-weight: 700; letter-spacing: -1.5px; }
+.tag { font-size: 28px; }
+.node { font-size: 24px; font-weight: 600; }
+.sub { font-size: 22px; }
+.cap { font-size: 22px; }
+.small { font-size: 20px; }
+.num { font-variant-numeric: tabular-nums; }
+.hdr { font-size: 20px; }
+.row { font-size: 24px; }
+.val { font-size: 22px; }
+</style>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="20" fill="#faf9f5" stroke="#e6e3d9" stroke-width="1"/>
+<text class="mono eyebrow mu" x="72" y="104">SONY A7C II · MACOS</text>
+<text class="sans title tx" x="68" y="190" style="font-size:76px">a7c2-autoedit</text>
+<text class="sans tag mu" x="72" y="250">插上存储卡，剩下的自动完成。</text>
+<text class="sans tag mu" x="72" y="290">归档、修图、放进「照片」。</text>
+<text class="sans tag mu" x="72" y="330">存进去的是 RAW，随时可以复原。</text>
+<g fill="none" stroke="#c4bfb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M918 125 H966"/>
+<path d="M1091 172 V248"/>
+<path d="M966 295 H918"/>
+</g>
+<rect x="668" y="78" width="250" height="94" rx="14" fill="#ffffff" stroke="#dedacf" stroke-width="1.5"/>
+<circle cx="690" cy="110" r="5" fill="#5f7347"/>
+<text class="sans node tx" x="704" y="118">存储卡</text>
+<text class="sans sub mu" x="704" y="150">只找新照片</text>
+<rect x="966" y="78" width="250" height="94" rx="14" fill="#ffffff" stroke="#dedacf" stroke-width="1.5"/>
+<circle cx="988" cy="110" r="5" fill="#5f7347"/>
+<text class="sans node tx" x="1002" y="118">归档原片</text>
+<text class="sans sub mu" x="1002" y="150">SHA-256 校验</text>
+<rect x="966" y="248" width="250" height="94" rx="14" fill="#ffffff" stroke="#dedacf" stroke-width="1.5"/>
+<circle cx="988" cy="280" r="5" fill="#5f7347"/>
+<text class="sans node tx" x="1002" y="288">修图加滤镜</text>
+<text class="sans sub mu" x="1002" y="320">校色 · 默认奶油</text>
+<rect x="668" y="248" width="250" height="94" rx="14" fill="#ffffff" stroke="#dedacf" stroke-width="1.5"/>
+<circle cx="690" cy="280" r="5" fill="#b3532f"/>
+<text class="sans node tx" x="704" y="288">「照片」</text>
+<text class="sans sub mu" x="704" y="320">RAW + 可复原编辑</text>
+<text class="sans small mu" x="1069" y="218" text-anchor="end">弹出卡</text>
+</svg>

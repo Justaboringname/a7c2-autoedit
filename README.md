@@ -1,10 +1,24 @@
-# a7c2-autoedit
+<div align="center">
 
-插上索尼 A7C II 的存储卡，剩下的自动完成：找出新照片 → 归档原片 → 弹出卡 → 修图加滤镜 → 放进 macOS「照片」。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="a7c2-autoedit：插上索尼 A7C II 的存储卡，只找新照片，归档原片并做 SHA-256 校验，弹出卡，修图加滤镜，最后以 RAW 加可复原编辑的形式放进 macOS「照片」。">
+</picture>
 
-*Insert a Sony A7C II card into a Mac: new photos are archived with SHA-256 verification, the card is ejected, RAWs are developed and graded, and they land in Apple Photos as the original RAW with a revertible edit. It is also a [Claude Code](https://claude.com/claude-code) skill. Docs are in Chinese.*
+<br>
 
-_Last updated: 2026-12-23_
+[![License: MIT](https://img.shields.io/badge/license-MIT-788c5d?style=flat-square)](LICENSE)
+![macOS 15+](https://img.shields.io/badge/macOS-15%2B-788c5d?style=flat-square)
+![Python 3.12+ · Swift](https://img.shields.io/badge/code-Python%203.12%2B%20%C2%B7%20Swift-788c5d?style=flat-square)
+![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-d97757?style=flat-square)
+
+</div>
+
+_Last updated: 2026-12-26_
+
+**a7c2-autoedit**：插上索尼 A7C II 的存储卡，剩下的自动完成：找出新照片 → 归档原片 → 弹出卡 → 修图加滤镜 → 放进 macOS「照片」。
+
+> **EN TL;DR** — Insert a Sony A7C II card into a Mac: new photos are archived with SHA-256 verification, the card is ejected, RAWs are developed and graded, and they land in Apple Photos as the original RAW with a revertible edit. It is also a [Claude Code](https://claude.com/claude-code) skill. Docs are in Chinese.
 
 ## 它做什么
 
